@@ -6,7 +6,7 @@ import { skillGroups } from "@/lib/skills";
 import { PrintButton } from "./PrintButton";
 
 /* 이력서. 구성은 catsbi 이력서(소개 → 경력 → 기술 → 학력 → 주요 프로젝트 → 경력기술서)를 따르고,
-   내용은 포트폴리오 사이트와 같은 데이터(content.ts)를 쓴다. A4로 인쇄해 /resume.pdf를 만든다.
+   내용은 포트폴리오 사이트와 같은 데이터(content.ts)를 쓴다. A4로 인쇄해 /이력서_김헌영.pdf를 만든다.
    사이트 테마와 상관없이 항상 밝은 종이 색으로 그린다. */
 
 export const metadata: Metadata = {

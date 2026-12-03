@@ -116,6 +116,21 @@ function Card({ p, index, total }: { p: Project; index: number; total: number })
               </div>
             </dl>
 
+            {p.goal && (
+              <dl className="grid gap-2 rounded-2xl border px-5 py-4 text-sm leading-relaxed" style={{ borderColor: `${p.accent}55` }}>
+                <div className="flex gap-3">
+                  <dt className="w-12 shrink-0 text-muted">{lang === "ko" ? "목표" : "Goal"}</dt>
+                  <dd>{p.goal.target[lang]}</dd>
+                </div>
+                <div className="flex gap-3">
+                  <dt className="w-12 shrink-0 font-semibold" style={{ color: p.accent }}>
+                    {lang === "ko" ? "성과" : "Result"}
+                  </dt>
+                  <dd className="font-semibold">{p.goal.outcome[lang]}</dd>
+                </div>
+              </dl>
+            )}
+
             {p.slug === "omfres" && <RaceSim className="max-w-[520px]" />}
             {p.slug === "boardingpass" && <GuardMachine />}
 

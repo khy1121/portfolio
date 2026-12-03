@@ -177,7 +177,7 @@ export function Hero() {
               </Magnetic>
               <Magnetic strength={0.25}>
                 <a
-                  href="/resume.pdf"
+                  href="/이력서_김헌영.pdf"
                   className="whitespace-nowrap rounded-full border border-line px-5 py-2.5 text-sm font-semibold transition-colors hover:border-fg"
                 >
                   {t.cta2}

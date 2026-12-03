@@ -1,7 +1,6 @@
 import {
   siAnthropic,
   siChromatic,
-  siDocker,
   siEslint,
   siFastapi,
   siFigma,
@@ -68,7 +67,6 @@ export const skillGroups: { group: string; items: Skill[] }[] = [
     items: [
       { name: "Vercel", icon: siVercel },
       { name: "GitHub Actions", icon: siGithubactions },
-      { name: "Docker", icon: siDocker },
       { name: "Git", icon: siGit },
       { name: "GitHub", icon: siGithub },
       { name: "Figma", icon: siFigma },
