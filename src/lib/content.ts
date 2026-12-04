@@ -471,7 +471,7 @@ export const resume = {
     },
   ],
   certificates: [
-    { when: "2026.12", name: "정보처리기사 (취득 예정)" },
+    { when: "2026.09", name: "정보처리기사 필기 합격 (실기 결과 2026.12 발표 예정)" },
     { when: "2026.09", name: "SQLD" },
     { when: "2026.05", name: "멋쟁이사자처럼 교내 해커톤 대상" },
   ],

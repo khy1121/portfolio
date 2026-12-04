@@ -137,7 +137,7 @@ const OTHERS: { slug: string; title: string; period: string; role: string; line:
 const EXPERIENCE: { org: string; period: string; title: string; bullets: string[] }[] = [
   {
     org: "Cropy 산학협력 프로젝트",
-    period: "2026.07 – 2026.11",
+    period: "2026.09 – 2026.11",
     title: "팀장 (팀 5인) · 기획·팀 운영, 오프라인 진단 PWA",
     bullets: [
       "팀 운영: 주차별 스프린트·GitHub 이슈로 작업 분담, 첫날 문서·기본 코드를 올려 바로 개발 착수",
@@ -146,7 +146,7 @@ const EXPERIENCE: { org: string; period: string; title: string; bullets: string[
   },
   {
     org: "멋쟁이사자처럼 14기",
-    period: "2026.03 – 2026.07",
+    period: "2026.03 – 2026.12",
     title: "프론트엔드 트랙",
     bullets: ["React 교육 과정 수료 · 교내 해커톤 대상(NADOK), 연합 해커톤 프론트엔드(MCM Boarding Pass)"],
   },
@@ -159,8 +159,8 @@ const EXPERIENCE: { org: string; period: string; title: string; bullets: string[
 ];
 
 const EDU: { k: string; items: ReactNode[] }[] = [
-  { k: "한성대학교", items: ["컴퓨터공학부 웹공학트랙", "2021.03 – 2027.02 졸업예정", <span key="g">전공 평점 <b>3.94</b> / 4.5</span>] },
-  { k: "자격증", items: ["SQLD (2026.09)", "정보처리기사 (2026.12 결과 발표 예정)"] },
+  { k: "한성대학교", items: ["컴퓨터공학부 웹공학트랙", "2021.03 – 2027.02 졸업예정", <span key="g">학점 <b>3.95</b> / 4.5</span>] },
+  { k: "자격증", items: ["SQLD (2026.09)", "정보처리기사 필기 합격 (2026.09)"] },
   { k: "수상 · 장학", items: ["멋쟁이사자처럼 교내 해커톤 대상 (2026.05)", "단과대 최우수 장학금 (3학년 2학기)"] },
 ];
 
@@ -289,7 +289,7 @@ export default function SubmitResumeV5Page() {
             <div id="photo-slot" className="hidden h-[30mm] w-[23mm] shrink-0 overflow-hidden rounded-[3px] border" style={{ borderColor: C.line }} />
             <div className="min-w-0 flex-1 space-y-1 leading-[1.65]">
               <p>
-                <b>서비스의 실패 상황까지 설계하는 프론트엔드 개발자</b> 김헌영입니다. 교수 3명·학생 22명이 쓴 상담 예약 서비스와, 출시 2주 만에 17명이 가입한 일정 조율 앱
+                <b>서비스의 실패 상황까지 설계하는 프론트엔드 개발자</b> 김헌영입니다. 교수 3명·학생 22명이 쓴 상담 예약 서비스와, 출시 2주 만에 16명이 가입한 일정 조율 앱
                 Overlap을 직접 만들고 운영하며 사용자가 막히는 지점을 고쳐 왔습니다.
               </p>
               <p>동시 예약 충돌, 배포 후 청크 로딩 실패, 앱 재실행 시 인증 초기화처럼 정상 흐름 밖의 상황을 먼저 정하고 복구 경로를 설계합니다.</p>

@@ -165,7 +165,7 @@ const EXPERIENCE: { org: string; period: string; title: string; bullets: string[
 
 const EDU: { k: string; items: ReactNode[] }[] = [
   { k: "한성대학교", items: ["컴퓨터공학부 웹공학트랙", "2021.03 – 2027.02 졸업예정", <span key="g">학점 <b>3.95</b> / 4.5</span>] },
-  { k: "자격증", items: ["SQLD (2026.09)", "정보처리기사 (2026.12 결과 발표 예정)"] },
+  { k: "자격증", items: ["SQLD (2026.09)", "정보처리기사 필기 합격 (2026.09)"] },
   { k: "수상 · 장학", items: ["멋쟁이사자처럼 교내 해커톤 대상 (2026.05)", "단과대 최우수 장학금 (3학년 2학기)"] },
 ];
 
