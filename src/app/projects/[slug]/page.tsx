@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/projects/[slug]">
   const { slug } = await params;
   const p = projects.find((x) => x.slug === slug);
   if (!p) return {};
-  return { title: `${p.title} — 김헌영`, description: p.summary.ko };
+  return { title: `${p.title} — 김헌영`, description: p.summary.ko, alternates: { canonical: `/projects/${slug}` } };
 }
 
 export default async function ProjectPage({ params }: PageProps<"/projects/[slug]">) {
