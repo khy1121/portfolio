@@ -153,7 +153,7 @@ const EXPERIENCE: { org: string; period: string; title: string; bullets: string[
     org: "멋쟁이사자처럼 14기",
     period: "2026.03 – 2026.12",
     title: "프론트엔드 트랙",
-    bullets: ["React 교육 과정 수료 · 교내 해커톤 대상(NADOK), 연합 해커톤 프론트엔드(MCM Boarding Pass)"],
+    bullets: ["React 교육 과정 수료 · 교내 해커톤 대상(NADOK), 연합 해커톤 MCM FE 총괄, 4호선톤 붕붕어스 FE"],
   },
   {
     org: "창업동아리 · 바더",
