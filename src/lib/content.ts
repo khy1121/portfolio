@@ -448,7 +448,7 @@ export const resume = {
       title: "프론트엔드 트랙",
       period: "2026.03 – 2026.12",
       bullets: [
-        "React 교육 과정 수료 · 연합 해커톤 프론트엔드 (MCM Boarding Pass: 인증·가입, 쇼핑, 3D 여권 담당)",
+        "React 교육 과정 수료 · 교내 해커톤 대상(NADOK), 연합 해커톤 MCM Boarding Pass FE 2인 중 총괄, 4호선톤 붕붕어스 FE 2인 중 1명",
       ],
     },
     {
