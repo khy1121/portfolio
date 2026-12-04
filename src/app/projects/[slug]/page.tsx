@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/lib/content";
 import { ThemeButton } from "@/components/resume/Sidebar";
-import { CaseStudies, ExternalLinks, PhonePreview, SimSection, StatusBadge, Stats, Tag, hasSim } from "@/components/resume/ProjectParts";
+import { CaseStudies, ExternalLinks, GoalLine, PhonePreview, SimSection, StatusBadge, Stats, Tag, hasSim } from "@/components/resume/ProjectParts";
 
 /* 프로젝트 상세(케이스 스터디). 홈에서는 요약만 보여 주고, 문제와 해결 과정은 여기서 한 프로젝트씩 읽는다 */
 
@@ -73,7 +73,10 @@ export default async function ProjectPage({ params }: PageProps<"/projects/[slug
             </dl>
 
             <div className="mt-8 border-t border-line pt-6">
-              <Stats p={p} large />
+              <GoalLine p={p} />
+              <div className={p.goal ? "mt-6" : ""}>
+                <Stats p={p} large />
+              </div>
             </div>
             <div className="mt-8">
               <ExternalLinks p={p} />

@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { projects, resume, sections, type Project } from "@/lib/content";
 import { skillGroups, type Skill } from "@/lib/skills";
 import { CopyEmail } from "./CopyEmail";
-import { ExternalLinks, PhonePreview, StatusBadge, Stats, Tag } from "./ProjectParts";
+import { ExternalLinks, GoalLine, PhonePreview, StatusBadge, Stats, Tag } from "./ProjectParts";
 
 function Section({ id, children }: { id: (typeof sections)[number]["id"]; children: ReactNode }) {
   const i = sections.findIndex((s) => s.id === id);
@@ -121,6 +121,11 @@ function FeaturedCard({ p }: { p: Project }) {
             {p.kind}
           </p>
           <p className="mt-4 leading-relaxed">{p.summary.ko}</p>
+          {p.goal && (
+            <div className="mt-5">
+              <GoalLine p={p} />
+            </div>
+          )}
           <div className="mt-5">
             <Stats p={p} large />
           </div>
@@ -251,7 +256,7 @@ export function Contact() {
         <a href={resume.github} target="_blank" rel="noreferrer" className="rounded border border-line px-5 py-2.5 hover:border-fg">
           GitHub
         </a>
-        <a href="/resume.pdf" className="rounded border border-line px-5 py-2.5 hover:border-fg">
+        <a href="/이력서_김헌영.pdf" className="rounded border border-line px-5 py-2.5 hover:border-fg">
           이력서 PDF
         </a>
       </div>

@@ -66,6 +66,25 @@ export function PhonePreview({ p, eager = false, className = "" }: { p: Project;
   );
 }
 
+/* 목표 → 성과. 사전에 정한 목표(없으면 외부 기준)와 실제 결과를 한 상자에 둔다 */
+export function GoalLine({ p }: { p: Project }) {
+  if (!p.goal) return null;
+  return (
+    <dl className="grid gap-1.5 rounded border border-line bg-card px-4 py-3 text-sm leading-relaxed">
+      <div className="flex gap-3">
+        <dt className="w-9 shrink-0 font-semibold text-muted">목표</dt>
+        <dd>{p.goal.target.ko}</dd>
+      </div>
+      <div className="flex gap-3">
+        <dt className="w-9 shrink-0 font-semibold" style={{ color: p.accent }}>
+          성과
+        </dt>
+        <dd className="font-semibold">{p.goal.outcome.ko}</dd>
+      </div>
+    </dl>
+  );
+}
+
 export function Stats({ p, large = false }: { p: Project; large?: boolean }) {
   return (
     <ul className={`flex flex-wrap ${large ? "gap-x-10 gap-y-4" : "gap-x-6 gap-y-2"}`}>

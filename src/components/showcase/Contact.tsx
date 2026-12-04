@@ -71,7 +71,7 @@ export function Contact() {
             </a>
           </Magnetic>
           <Magnetic>
-            <a href="/resume.pdf" className="rounded-full border border-bg/30 px-5 py-2.5 hover:border-bg">
+            <a href="/이력서_김헌영.pdf" className="rounded-full border border-bg/30 px-5 py-2.5 hover:border-bg">
               {t.resume}
             </a>
           </Magnetic>

@@ -137,9 +137,9 @@ function buildCommands(): Cmd[] {
       id: "resume",
       group: "action",
       label: "이력서 PDF 열기",
-      note: "/resume.pdf",
+      note: "/이력서_김헌영.pdf",
       keywords: "resume cv pdf download 이력서 경력기술서 내려받기",
-      run: () => openUrl("/resume.pdf"),
+      run: () => openUrl("/이력서_김헌영.pdf"),
     },
     {
       id: "theme",
